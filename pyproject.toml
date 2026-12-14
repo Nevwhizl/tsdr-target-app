@@ -1,0 +1,10 @@
+[project]
+name = "tsdr-target-app"
+version = "0.1.0"
+description = "TSDR Agent 的維護標的：簡易購物車與報價 API（測試與故障注入用）"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-p no:cacheprovider"

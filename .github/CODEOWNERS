@@ -1,0 +1,5 @@
+# 受保護路徑：修改需要 code owner 審查（搭配 Branch Protection 的 "Require review from Code Owners"）
+# TSDR Agent 的 Policy Engine 也會禁止寫入這些路徑。
+/tests/acceptance/  @Nevwhizl
+/config/            @Nevwhizl
+/.github/           @Nevwhizl

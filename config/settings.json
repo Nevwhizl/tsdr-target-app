@@ -1,0 +1,7 @@
+{
+  "tax_rate": 0.10,
+  "discount_codes": {
+    "SAVE10": 0.10,
+    "VIP20": 0.20
+  }
+}
