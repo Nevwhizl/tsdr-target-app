@@ -48,5 +48,5 @@ def quote(items: list[LineItem], discount_code: str | None = None) -> Quote:
     discount = _round(subtotal * discount_rate(discount_code))
     taxable = subtotal - discount
     tax = _round(taxable * TAX_RATE)
-    total = taxable
+    total = taxable + tax
     return Quote(subtotal=subtotal, discount=discount, tax=tax, total=total)
