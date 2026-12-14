@@ -1,5 +1,4 @@
 import pytest
-
 from app.catalog import UnknownProductError, get_product, in_stock
 
 

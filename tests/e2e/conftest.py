@@ -5,7 +5,6 @@ import time
 
 import pytest
 import uvicorn
-
 from app.main import app
 
 
